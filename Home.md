@@ -1,4 +1,4 @@
-# Final Project - Vibration Sensor Integration to Pinball Project
+# Final Project - Pinball Bumper with Vibration Sensor Integration
 ## Introduction
 For my individual project for the pinball project, I propose to create obstacles in the course, primarily bumpers, hooked up with vibration sensors to score points for the game. This scoring mechanism will interface with the central Arduino to display the score calculated with the vibration sensor and a set amount of points per hit.
 ### Components
@@ -22,3 +22,13 @@ The solution to creating a simpler mechanism was to create a simple circuit in o
 **Figure 2: Cross Section of the Bumper**
 
 ![](https://github.com/eicherbe/ECE484Pinball_VibrationSensor/blob/main/Photos%20of%20bumper/bumper%20print.png)
+
+### Implementing the Vibration Sensor
+
+After the bumper was installed on the playfield, the vibration sensor needed to be attached. To attach, one of the options was to attach a 3D print of a holder to the solenoid, and attach the vibration sensor to it. I determined that this method may hinder the ability of the vibration sensor to detect the solenoid firing, so the idea was not used. The method chosen was to attach the vibration sensor directly to the solenoid via zip ties in order to get the best reading.
+
+## Analysis
+### Issues
+One of the main issues encountered was the vibration sensor not detecting the vibration of the solenoid firing. Unfortunately, the vibration sensor was not strong enough, or the solenoid did not fire strong enough to be detected, or both. Due to time constraints of the project, the vibration sensor had to be scrapped, leaving just the bumper in play.
+
+Second, there were issues with the bumper not firing consistently. This was due to the metal ball not making contact with the bumper for long enough to complete the circuit. This issue was solved by placing more tape to slow the ball down more, which led to the ball making contact for longer.
