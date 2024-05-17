@@ -6,3 +6,12 @@ The main components of this individual project are vibration sensors and bumpers
 ### Foreseen Challenges
 The main challenge of this individual project is creating the interface between the solenoids for the bumpers and how to read their vibrations into the vibration sensor, and correlating the vibration sensor signal into a score for the game.
 
+## Process
+
+### Buidling the bumper
+The bumper was a difficult design to figure out. A lot of pinball machine bumpers have a very complex triggering and reset system, with many small parts such as a skirt to detect the ball, springs and pieces to reset the bumper after the solenoid or plunger fires.
+
+(this photo is not my own. All credit to https://myplace.frontier.com/~woodrails/physics/popbumpers.html)
+** Figure 1: Schematic of a Bumper**
+
+![](https://github.com/eicherbe/ECE484Pinball_VibrationSensor/blob/main/Photos%20of%20bumper/popbumper.gif)
