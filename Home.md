@@ -35,4 +35,7 @@ Second, there were issues with the bumper not firing consistently. This was due 
 
 ## Demonstration
 
+[Youtube link to Pinball Demonstration and bumper in action.](https://youtu.be/Ql-Cu-7Gxs4)
+The photo below is a picture of the finished pinball machine. The bumper is pictured in the center, with the copper tape ring visible.
+
 ![Pinball machine, with the bumper in the center.](https://github.com/eicherbe/ECE484Pinball_VibrationSensor/blob/main/Machine.jpg)
